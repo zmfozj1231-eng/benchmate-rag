@@ -175,7 +175,8 @@ def gen_3b_paragraph():
 정답 쪽이 검색된 {n_hit}문항만 보면 3B의 정답률은 {pct(acc_hit)}, 거부율은 {pct(ref_hit)}였다. {GEN3B_COMMENT}</p>"""
 
 
-GEN3B_COMMENT = ""
+GEN3B_COMMENT = ("모델을 키우면 표에서 수치를 읽는 능력과 근거 표기가 뚜렷하게 좋아졌다(Q04의 532 nm 응답 시간을 3B는 맞혔다). "
+    "그러나 거부율은 줄지 않고 오히려 늘어, 과잉 거부는 모델 크기만으로 해결되지 않는다. 거부 기준을 데이터로 가르치는 미세 튜닝이 필요한 이유이다.")
 
 
 DISCUSSION = f"""
