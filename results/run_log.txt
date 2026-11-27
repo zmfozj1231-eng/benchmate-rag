@@ -1,0 +1,58 @@
+Q10 Meadowlark 초고속(UHSP) 1024 SLM의 532 nm 응답 시간은? -> What is the response time of the 532nm wavelength in the UHSP-1024 SLI of Meadowlark?
+Q11 HOLOEYE PLUTO-2 SLM의 해상도와 픽셀 피치는? -> What are the resolution and pixel pitch of HOLOEYE Pluto-2 SLM?
+Q12 HOLOEYE LETO SLM의 픽셀 피치는 얼마야? -> Pixel pitch of HOLOEYE LEO SLM
+Q13 HOLOEYE GAEA-2의 픽셀 피치는? -> Pixel pitch of HOLOEYE GAEA-2
+Q14 GAEA-2에 633 nm 빛을 쓰고 2픽셀 주기 격자를 띄우면 회절각이 몇 도야? -> What is the diffraction angle when using GAEA-2 with a 633nm light source and a 2-pixel pitch grating?
+Q15 HOLOEYE LUNA SLM의 공간 분해능은 몇 lp/mm야? -> What is the spatial resolution of HOLOEYE Luna SLM in lp/mm?
+Q16 HOLOEYE LC 2012를 532 nm에서 쓰면 위상 변조가 어느 정도 나와? -> What is the amount of phase distortion that occurs when using HOLOEYE LC 2012 at 532 nm?
+Q17 HOLOEYE SLM을 돌리려면 전용 드라이버를 꼭 설치해야 해? -> Do I need to install the dedicated driver to rotate HOLOEYE SLM?
+Q18 PLUTO-2.1 VIS-014 버전의 최대 위상은 633 nm에서 얼마야? -> What is the maximum wavelength of PLUTO-2.1 VIS-014 version?
+Q19 PLUTO-2.1 high retardation 버전은 위상 깜빡임(flicker)과 관련해 어떤 장점이 있어? -> What are the advantages of the Pluto-2.1 version with high retardation regarding flicker?
+Q20 Hamamatsu X15213의 픽셀 피치는? -> Hamamatsu X15213 pixel pitch is?
+Q21 Hamamatsu X15213에 넣는 빔 지름은 얼마 이상이 권장돼? -> What is the recommended beam diameter to insert in Hamamatsu X15213?
+Q22 LCOS-SLM에서 세기는 안 바꾸고 위상만 변조하려면 입사광 편광을 어떻게 맞춰야 해? -> How to align the incident polarization so that phase modulation alone is achieved in LCOS-SLM without changing the beam position?
+Q23 Hamamatsu X15213은 PC와 어떤 인터페이스로 연결해? -> Hamamatsu X15213 manual for USB connection to PC
+Q24 Hamamatsu X15213의 픽셀 구조에 의한 회절 손실은 얼마 이하야? -> What is the acceptable level of pixel structure-induced distortion for Hamamatsu X15213?
+Q25 X15213-03BL/-03BR은 1050 nm에서 평균 몇 W 레이저까지 쓸 수 있어? -> What is the maximum power output of the X15213-03BL/03BR laser in microwatts (mW) at 1050nm wavelength?
+Q26 첨두 출력이 아주 높은 펄스 레이저를 LCOS-SLM에 쏘면 액정층에서 어떤 현상 때문에 손상이 생겨? -> What damage occurs on an LCD layer when a high-power laser is shot at it using an LCOS-SLM system with very high output?
+Q27 X15213에 새 위상 영상을 보낸 뒤 위상 분포가 안정되기까지 시간이 얼마나 걸려? -> How long does it take for the position distribution to stabilize after sending a new pose image on X15213?
+Q28 X15213에서 관찰되는 위상 요동(fluctuation)은 액정 구동 주파수 몇 Hz와 관련 있어? -> What is the relationship between the tremor observed in X15213 (fluctuation) and the liquid crystal drive frequency?
+Q29 X15213 유전체 미러 타입과 알루미늄 미러 타입의 광 이용 효율은 각각 어느 정도야? -> What are the light utilization efficiencies of X15213's genetic mirror type and aluminum mirror type?
+Q30 X15213 평탄도(flatness)를 소프트웨어로 보정하면 PV 값이 얼마까지 내려가? -> How much can the PV value decrease when correcting flatness using software?
+Q31 LCOS-SLM이 레이저에 손상되는 유형에는 어떤 것들이 있어? -> What types of damage can an LCOS-SLM suffer from exposure to laser light?
+Q32 HeNe 레이저 키트의 발진 파장과 출력은? -> HeNe Laser Kit Spectral Line Width and Output
+Q33 HeNe 키트 레이저 튜브의 동작 전압과 전류는? -> What are the operating voltage and current of the laser tube in HeNe kit?
+Q34 HeNe 레이저 출력이 낮게 나와. 뭘 의심해야 해? -> What could be checked to diagnose low HeNe laser output?
+Q35 HeNe 튜브의 브루스터 창은 어떻게 닦아? -> How do I clean the Bruiser nozzle of an HeNe tube?
+Q36 HeNe 전원을 끈 뒤에도 감전 위험이 있다는데 왜 그래? -> Why is there still a risk of electrocution even after turning off the HeNe power?
+Q37 HeNe 레이저 키트의 레이저 안전 등급은? -> What is the laser safety grade of HeNe laser kit?
+Q38 FLIR Blackfly S를 GPIO로 외부 전원 공급할 때 전압과 최대 소비전력은? -> What are the voltage and maximum power consumption when supplying external power to FLIR Blackfly S via GPIO?
+Q39 Blackfly S GigE 카메라가 자꾸 연결이 끊기는데, heartbeat timeout 기본값이 몇이야? -> Heartbeat timeout default value for Blackfly S GigE camera that keeps disconnecting connection frequently?
+Q40 카메라에서 글로벌 셔터의 장점은 뭐야? -> What are the advantages of using a global shutter in a camera?
+U01 Thorlabs EXULUS-HD2 SLM의 픽셀 피치는? -> What is the pixel pitch of Thorlabs EXULUS-HD2 SLM?
+U02 Santec SLM-200의 액정 응답 시간은 얼마야? -> SLM-200 LCD response time is how many ms?
+U03 HeNe 키트 레이저 튜브의 수명은 몇 시간이야? -> How long does the life of a HeNe laser tube last?
+U04 FLIR Blackfly S 센서의 양자 효율(QE)은 몇 퍼센트야? -> What is the quantum efficiency (QE) of FLIR Blackfly S sensor?
+U05 HOLOEYE PLUTO-2.1 광학 헤드의 무게는 몇 g이야? -> What is the weight of HOLOEYE PLUTO-2.1 optical head in grams?
+U06 Meadowlark 1024x1024 SLM의 보증 기간은? -> What is the warranty period for Meadowlark 1024x1024 SLM?
+U07 Meadowlark 1920x1200 SLM의 레이저 손상 임계값은 몇 W/cm²야? -> What is the laser damage threshold in mW/µm² for the Meadowlark 1920x1200 SLM?
+U08 Thorlabs EXULUS SLM을 제어하는 소프트웨어 이름이 뭐야? -> What is the software name used to control Thorlabs EXULUS SLM?
+U09 Coherent OBIS 532 nm 레이저의 정격 출력은? -> What is the specified output of the Coherent OBIS 532 nm laser?
+U10 4f 시스템에서 0차광을 막는 조리개는 지름 몇 mm로 해야 해? -> What is the diameter of the filter required to block 0th order light in a 4F system?
+                   retriever  Hit@1  Hit@4  Hit@10   MRR@10
+               BM25 (한국어 질문)  0.425  0.575   0.725 0.495208
+             BM25 (영어 번역 질문)  0.550  0.775   0.850 0.655417
+              Dense (한국어 질문)  0.575  0.850   0.950 0.693542
+            Dense (영어 번역 질문)  0.575  0.850   0.975 0.716944
+Hybrid (BM25-영어 + Dense-한국어)  0.675  0.825   0.925 0.753671
+RAG retriever: Dense (영어 번역 질문)
+Q01 (27s) Meadowlark 1920x1200 SLM의 픽셀 피치가 얼마야?
+  -> 픽셀 피치는 8.0 x 8.0 μm입니다.
+Q02 (43s) Meadowlark 1920x1200 SLM의 필 팩터(fill factor)는 몇 퍼센트야?
+  -> 필 팩터(fill factor)는 90%이다. [1]번 구절에서 "standard SLMs will range from 70 – 90%"라고 밝혀진 바 있다.
+Q03 (35s) Meadowlark 1920x1200 SLM에서 E-시리즈와 S-시리즈는 비트 깊이가 어떻게 달라?
+  -> E-Series SLMs are offered with 8-bit operation, while S-Series SLMs support 10-bit operation. [2]
+Q04 (25s) Meadowlark 1920x1200 SLM을 532 nm에서 쓰면 (400-800 nm AR 코팅 기준) 액정 응답 시간이 얼마나 돼?
+  -> 문서에서 찾을 수 없습니다.
+Q05 (19s) Meadowlark 1920x1200 SLM의 위상 리플(phase ripple)은 어느 정도야?
+  -> 문서에서 찾을 수 없습니다.

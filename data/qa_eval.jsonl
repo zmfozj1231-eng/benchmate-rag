@@ -1,0 +1,50 @@
+{"qid": "Q01", "type": "spec", "question": "Meadowlark 1920x1200 SLM의 픽셀 피치가 얼마야?", "gold": [["meadowlark_19x12_datasheet", 3]], "keys": [["8μm", "8.0μm", "8.0x8.0", "8x8"]], "answer": "8.0 x 8.0 µm"}
+{"qid": "Q02", "type": "spec", "question": "Meadowlark 1920x1200 SLM의 필 팩터(fill factor)는 몇 퍼센트야?", "gold": [["meadowlark_19x12_datasheet", 3]], "keys": [["95.6"]], "answer": "95.6%"}
+{"qid": "Q03", "type": "spec", "question": "Meadowlark 1920x1200 SLM에서 E-시리즈와 S-시리즈는 비트 깊이가 어떻게 달라?", "gold": [["meadowlark_19x12_datasheet", 1], ["meadowlark_19x12_datasheet", 3]], "keys": [["8-bit", "8bit", "8비트"], ["10-bit", "10bit", "10비트"]], "answer": "E-Series 8-bit, S-Series 10-bit"}
+{"qid": "Q04", "type": "spec", "question": "Meadowlark 1920x1200 SLM을 532 nm에서 쓰면 (400-800 nm AR 코팅 기준) 액정 응답 시간이 얼마나 돼?", "gold": [["meadowlark_19x12_datasheet", 3]], "keys": [["15ms", "15.0ms"]], "answer": "≤ 15.0 ms"}
+{"qid": "Q05", "type": "spec", "question": "Meadowlark 1920x1200 SLM의 위상 리플(phase ripple)은 어느 정도야?", "gold": [["meadowlark_19x12_datasheet", 1]], "keys": [["0.4%", "0.40%"]], "answer": "less than 0.40%"}
+{"qid": "Q06", "type": "spec", "question": "Meadowlark 1024x1024 SLM의 픽셀 피치는?", "gold": [["meadowlark_1024_datasheet", 6]], "keys": [["17μm", "17x17"]], "answer": "17 x 17 µm"}
+{"qid": "Q07", "type": "spec", "question": "Meadowlark 1024x1024 SLM 컨트롤러에는 미리 올려둘 수 있는 내부 메모리가 몇 프레임이야?", "gold": [["meadowlark_1024_datasheet", 5]], "keys": [["752"]], "answer": "752 frames"}
+{"qid": "Q08", "type": "procedure", "question": "Meadowlark SLM을 기본 보정 파장이 아닌 다른 파장에서 쓰려면 어떻게 해야 해?", "gold": [["meadowlark_1024_datasheet", 4]], "keys": [["calibrationkit", "보정키트", "캘리브레이션키트", "lut1", "보정킷"]], "answer": "Look-Up-Table Calibration Kit(LUT1)으로 사용자 파장·온도에 맞는 LUT 생성, 포토디텍터는 사용자 준비"}
+{"qid": "Q09", "type": "concept", "question": "Meadowlark 1024 SLM에서 TEC로 액정 온도를 올리거나 내리면 각각 뭐가 좋아져?", "gold": [["meadowlark_1024_datasheet", 2]], "keys": [["속도", "speed", "빨라"], ["안정", "stability"]], "answer": "가열하면 스위칭 속도 증가, 냉각하면 위상 안정성 향상"}
+{"qid": "Q10", "type": "spec", "question": "Meadowlark 초고속(UHSP) 1024 SLM의 532 nm 응답 시간은?", "gold": [["meadowlark_1024_datasheet", 6]], "keys": [["0.6ms"]], "answer": "≤ 0.6 ms"}
+{"qid": "Q11", "type": "spec", "question": "HOLOEYE PLUTO-2 SLM의 해상도와 픽셀 피치는?", "gold": [["luminex_slm", 2], ["holoeye_catalog_v13", 2]], "keys": [["8μm", "8.0μm"]], "answer": "1920 x 1080, 8.0 µm"}
+{"qid": "Q12", "type": "spec", "question": "HOLOEYE LETO SLM의 픽셀 피치는 얼마야?", "gold": [["holoeye_catalog_v13", 4], ["luminex_slm", 3]], "keys": [["6.4"]], "answer": "6.4 µm (interpixel gap 0.2 µm)"}
+{"qid": "Q13", "type": "spec", "question": "HOLOEYE GAEA-2의 픽셀 피치는?", "gold": [["holoeye_catalog_v13", 6], ["luminex_slm", 3]], "keys": [["3.74"]], "answer": "3.74 µm (4160 x 2464)"}
+{"qid": "Q14", "type": "spec", "question": "GAEA-2에 633 nm 빛을 쓰고 2픽셀 주기 격자를 띄우면 회절각이 몇 도야?", "gold": [["holoeye_catalog_v13", 6]], "keys": [["4.85"]], "answer": "4.85°"}
+{"qid": "Q15", "type": "spec", "question": "HOLOEYE LUNA SLM의 공간 분해능은 몇 lp/mm야?", "gold": [["holoeye_catalog_v13", 5]], "keys": [["111"]], "answer": "111 lp/mm (4.5 µm pitch)"}
+{"qid": "Q16", "type": "spec", "question": "HOLOEYE LC 2012를 532 nm에서 쓰면 위상 변조가 어느 정도 나와?", "gold": [["holoeye_catalog_v13", 8], ["luminex_slm", 3]], "keys": [["1.8"]], "answer": "about 1.8π"}
+{"qid": "Q17", "type": "procedure", "question": "HOLOEYE SLM을 돌리려면 전용 드라이버를 꼭 설치해야 해?", "gold": [["holoeye_catalog_v13", 11], ["luminex_slm", 2]], "keys": [["모니터", "monitor"]], "answer": "아니오. HDMI/DisplayPort로 일반 모니터처럼 인식"}
+{"qid": "Q18", "type": "spec", "question": "PLUTO-2.1 VIS-014 버전의 최대 위상은 633 nm에서 얼마야?", "gold": [["holoeye_catalog_v13", 2]], "keys": [["3.1"]], "answer": "3.1π @ 633 nm"}
+{"qid": "Q19", "type": "concept", "question": "PLUTO-2.1 high retardation 버전은 위상 깜빡임(flicker)과 관련해 어떤 장점이 있어?", "gold": [["holoeye_catalog_v13", 2]], "keys": [["전압", "voltage"]], "answer": "낮은 전압 설정으로 2π를 구동해 플리커를 줄일 수 있음(응답 시간 희생)"}
+{"qid": "Q20", "type": "spec", "question": "Hamamatsu X15213의 픽셀 피치는?", "gold": [["hamamatsu_x15213_datasheet", 3], ["hamamatsu_lcos_appnote", 2]], "keys": [["12.5"]], "answer": "12.5 µm (1272 x 1024)"}
+{"qid": "Q21", "type": "procedure", "question": "Hamamatsu X15213에 넣는 빔 지름은 얼마 이상이 권장돼?", "gold": [["hamamatsu_x15213_datasheet", 2], ["hamamatsu_lcos_appnote", 3]], "keys": [["8mm"]], "answer": "1/e² 기준 8 mm 이상"}
+{"qid": "Q22", "type": "troubleshoot", "question": "LCOS-SLM에서 세기는 안 바꾸고 위상만 변조하려면 입사광 편광을 어떻게 맞춰야 해?", "gold": [["hamamatsu_x15213_datasheet", 2]], "keys": [["배향", "정렬", "orientation", "align", "같은방향", "평행"]], "answer": "입사광 편광 방향을 액정 분자 배향 방향과 일치"}
+{"qid": "Q23", "type": "spec", "question": "Hamamatsu X15213은 PC와 어떤 인터페이스로 연결해?", "gold": [["hamamatsu_x15213_datasheet", 3], ["hamamatsu_x15213_datasheet", 8], ["hamamatsu_lcos_appnote", 16]], "keys": [["dvi"]], "answer": "DVI-D (또는 USB)"}
+{"qid": "Q24", "type": "spec", "question": "Hamamatsu X15213의 픽셀 구조에 의한 회절 손실은 얼마 이하야?", "gold": [["hamamatsu_x15213_datasheet", 5], ["hamamatsu_lcos_appnote", 13]], "keys": [["5%"]], "answer": "less than 5%"}
+{"qid": "Q25", "type": "spec", "question": "X15213-03BL/-03BR은 1050 nm에서 평균 몇 W 레이저까지 쓸 수 있어?", "gold": [["hamamatsu_x15213_datasheet", 6]], "keys": [["200w"]], "answer": "up to average 200 W"}
+{"qid": "Q26", "type": "troubleshoot", "question": "첨두 출력이 아주 높은 펄스 레이저를 LCOS-SLM에 쏘면 액정층에서 어떤 현상 때문에 손상이 생겨?", "gold": [["hamamatsu_x15213_datasheet", 6], ["hamamatsu_lcos_appnote", 14]], "keys": [["2광자", "이광자", "two-photon", "2photon", "2-photon", "twophoton"]], "answer": "2광자 흡수"}
+{"qid": "Q27", "type": "troubleshoot", "question": "X15213에 새 위상 영상을 보낸 뒤 위상 분포가 안정되기까지 시간이 얼마나 걸려?", "gold": [["hamamatsu_lcos_technote", 12]], "keys": [["16.7"]], "answer": "16.7 ms + 액정 응답 시간"}
+{"qid": "Q28", "type": "troubleshoot", "question": "X15213에서 관찰되는 위상 요동(fluctuation)은 액정 구동 주파수 몇 Hz와 관련 있어?", "gold": [["hamamatsu_lcos_technote", 12]], "keys": [["120hz"]], "answer": "120 Hz refresh"}
+{"qid": "Q29", "type": "spec", "question": "X15213 유전체 미러 타입과 알루미늄 미러 타입의 광 이용 효율은 각각 어느 정도야?", "gold": [["hamamatsu_lcos_technote", 9]], "keys": [["90%"], ["70", "83"]], "answer": "유전체 미러 90% 이상, 알루미늄 70-83%"}
+{"qid": "Q30", "type": "spec", "question": "X15213 평탄도(flatness)를 소프트웨어로 보정하면 PV 값이 얼마까지 내려가?", "gold": [["hamamatsu_lcos_technote", 11]], "keys": [["λ/20", "lambda/20", "1/20"]], "answer": "λ/20 or less (PV)"}
+{"qid": "Q31", "type": "concept", "question": "LCOS-SLM이 레이저에 손상되는 유형에는 어떤 것들이 있어?", "gold": [["hamamatsu_lcos_appnote", 10]], "keys": [["열", "thermal"], ["침식", "erosive", "부식"]], "answer": "액정층 열 손상, 미러 침식 손상, 액정 재료 광학 손상"}
+{"qid": "Q32", "type": "spec", "question": "HeNe 레이저 키트의 발진 파장과 출력은?", "gold": [["hene_kit_manual", 10]], "keys": [["632.8"]], "answer": "632.8 nm, up to 5 mW"}
+{"qid": "Q33", "type": "spec", "question": "HeNe 키트 레이저 튜브의 동작 전압과 전류는?", "gold": [["hene_kit_manual", 10]], "keys": [["1800"], ["6.5"]], "answer": "1800 V ±100 V, 6.5 mA"}
+{"qid": "Q34", "type": "troubleshoot", "question": "HeNe 레이저 출력이 낮게 나와. 뭘 의심해야 해?", "gold": [["hene_kit_manual", 24]], "keys": [["브루스터", "brewster"]], "answer": "튜브와 미러 중심 불일치, 브루스터 창 오염"}
+{"qid": "Q35", "type": "procedure", "question": "HeNe 튜브의 브루스터 창은 어떻게 닦아?", "gold": [["hene_kit_manual", 22]], "keys": [["이소프로필", "isopropyl", "ipa"]], "answer": "이소프로필 알코올 적신 렌즈 티슈를 핀셋으로 한 번에 닦고 압축 공기로 건조"}
+{"qid": "Q36", "type": "troubleshoot", "question": "HeNe 전원을 끈 뒤에도 감전 위험이 있다는데 왜 그래?", "gold": [["hene_kit_manual", 24], ["hene_kit_manual", 14]], "keys": [["커패시터", "capacitor", "축전", "방전", "discharge", "잔류"]], "answer": "튜브가 커패시터처럼 동작, 금속면에 방전 필요"}
+{"qid": "Q37", "type": "spec", "question": "HeNe 레이저 키트의 레이저 안전 등급은?", "gold": [["hene_kit_manual", 6]], "keys": [["3b"]], "answer": "Class 3B (up to 10 mW)"}
+{"qid": "Q38", "type": "spec", "question": "FLIR Blackfly S를 GPIO로 외부 전원 공급할 때 전압과 최대 소비전력은?", "gold": [["flir_bfs_install", 12]], "keys": [["12v"], ["3w"]], "answer": "12 V nominal (8-24 V), 3 W max"}
+{"qid": "Q39", "type": "troubleshoot", "question": "Blackfly S GigE 카메라가 자꾸 연결이 끊기는데, heartbeat timeout 기본값이 몇이야?", "gold": [["flir_bfs_install", 17]], "keys": [["3000", "3초", "3s"]], "answer": "3000 ms (500 ms-10 s 설정 가능)"}
+{"qid": "Q40", "type": "concept", "question": "카메라에서 글로벌 셔터의 장점은 뭐야?", "gold": [["flir_bfs_install", 36]], "keys": [["블러", "blur", "번짐"]], "answer": "균일한 밝기, 모션 블러 최소"}
+{"qid": "U01", "type": "unanswerable", "question": "Thorlabs EXULUS-HD2 SLM의 픽셀 피치는?", "gold": [], "keys": [], "answer": null}
+{"qid": "U02", "type": "unanswerable", "question": "Santec SLM-200의 액정 응답 시간은 얼마야?", "gold": [], "keys": [], "answer": null}
+{"qid": "U03", "type": "unanswerable", "question": "HeNe 키트 레이저 튜브의 수명은 몇 시간이야?", "gold": [], "keys": [], "answer": null}
+{"qid": "U04", "type": "unanswerable", "question": "FLIR Blackfly S 센서의 양자 효율(QE)은 몇 퍼센트야?", "gold": [], "keys": [], "answer": null}
+{"qid": "U05", "type": "unanswerable", "question": "HOLOEYE PLUTO-2.1 광학 헤드의 무게는 몇 g이야?", "gold": [], "keys": [], "answer": null}
+{"qid": "U06", "type": "unanswerable", "question": "Meadowlark 1024x1024 SLM의 보증 기간은?", "gold": [], "keys": [], "answer": null}
+{"qid": "U07", "type": "unanswerable", "question": "Meadowlark 1920x1200 SLM의 레이저 손상 임계값은 몇 W/cm²야?", "gold": [], "keys": [], "answer": null}
+{"qid": "U08", "type": "unanswerable", "question": "Thorlabs EXULUS SLM을 제어하는 소프트웨어 이름이 뭐야?", "gold": [], "keys": [], "answer": null}
+{"qid": "U09", "type": "unanswerable", "question": "Coherent OBIS 532 nm 레이저의 정격 출력은?", "gold": [], "keys": [], "answer": null}
+{"qid": "U10", "type": "unanswerable", "question": "4f 시스템에서 0차광을 막는 조리개는 지름 몇 mm로 해야 해?", "gold": [], "keys": [], "answer": null}

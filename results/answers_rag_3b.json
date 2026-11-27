@@ -1,0 +1,13 @@
+{
+ "Q01": {
+  "answer": "1920 x 1200 Spatial Light Modulator\nPixel Pitch: 8.0 x 8.0 µm [3]",
+  "ctx": [
+   143,
+   147,
+   145,
+   162
+  ],
+  "sec": 159.1,
+  "prompt_tokens": 1146
+ }
+}

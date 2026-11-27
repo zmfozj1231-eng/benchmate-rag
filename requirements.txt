@@ -1,0 +1,9 @@
+torch  # CPU 빌드: pip install torch --index-url https://download.pytorch.org/whl/cpu
+transformers>=5.0
+sentence-transformers
+rank_bm25
+pymupdf
+numpy
+pandas
+matplotlib
+requests

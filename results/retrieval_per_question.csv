@@ -1,0 +1,201 @@
+﻿qid,type,retriever,rank
+Q01,spec,BM25 (한국어 질문),5.0
+Q02,spec,BM25 (한국어 질문),1.0
+Q03,spec,BM25 (한국어 질문),1.0
+Q04,spec,BM25 (한국어 질문),1.0
+Q05,spec,BM25 (한국어 질문),1.0
+Q06,spec,BM25 (한국어 질문),
+Q07,spec,BM25 (한국어 질문),5.0
+Q08,procedure,BM25 (한국어 질문),8.0
+Q09,concept,BM25 (한국어 질문),1.0
+Q10,spec,BM25 (한국어 질문),1.0
+Q11,spec,BM25 (한국어 질문),1.0
+Q12,spec,BM25 (한국어 질문),3.0
+Q13,spec,BM25 (한국어 질문),1.0
+Q14,spec,BM25 (한국어 질문),1.0
+Q15,spec,BM25 (한국어 질문),1.0
+Q16,spec,BM25 (한국어 질문),1.0
+Q17,procedure,BM25 (한국어 질문),1.0
+Q18,spec,BM25 (한국어 질문),1.0
+Q19,concept,BM25 (한국어 질문),1.0
+Q20,spec,BM25 (한국어 질문),4.0
+Q21,procedure,BM25 (한국어 질문),
+Q22,troubleshoot,BM25 (한국어 질문),
+Q23,spec,BM25 (한국어 질문),1.0
+Q24,spec,BM25 (한국어 질문),3.0
+Q25,spec,BM25 (한국어 질문),2.0
+Q26,troubleshoot,BM25 (한국어 질문),
+Q27,troubleshoot,BM25 (한국어 질문),
+Q28,troubleshoot,BM25 (한국어 질문),6.0
+Q29,spec,BM25 (한국어 질문),
+Q30,spec,BM25 (한국어 질문),1.0
+Q31,concept,BM25 (한국어 질문),
+Q32,spec,BM25 (한국어 질문),10.0
+Q33,spec,BM25 (한국어 질문),10.0
+Q34,troubleshoot,BM25 (한국어 질문),4.0
+Q35,procedure,BM25 (한국어 질문),
+Q36,troubleshoot,BM25 (한국어 질문),4.0
+Q37,spec,BM25 (한국어 질문),
+Q38,spec,BM25 (한국어 질문),
+Q39,troubleshoot,BM25 (한국어 질문),1.0
+Q40,concept,BM25 (한국어 질문),
+Q01,spec,BM25 (영어 번역 질문),
+Q02,spec,BM25 (영어 번역 질문),2.0
+Q03,spec,BM25 (영어 번역 질문),1.0
+Q04,spec,BM25 (영어 번역 질문),1.0
+Q05,spec,BM25 (영어 번역 질문),1.0
+Q06,spec,BM25 (영어 번역 질문),
+Q07,spec,BM25 (영어 번역 질문),1.0
+Q08,procedure,BM25 (영어 번역 질문),3.0
+Q09,concept,BM25 (영어 번역 질문),1.0
+Q10,spec,BM25 (영어 번역 질문),
+Q11,spec,BM25 (영어 번역 질문),2.0
+Q12,spec,BM25 (영어 번역 질문),4.0
+Q13,spec,BM25 (영어 번역 질문),1.0
+Q14,spec,BM25 (영어 번역 질문),5.0
+Q15,spec,BM25 (영어 번역 질문),1.0
+Q16,spec,BM25 (영어 번역 질문),1.0
+Q17,procedure,BM25 (영어 번역 질문),3.0
+Q18,spec,BM25 (영어 번역 질문),1.0
+Q19,concept,BM25 (영어 번역 질문),1.0
+Q20,spec,BM25 (영어 번역 질문),3.0
+Q21,procedure,BM25 (영어 번역 질문),1.0
+Q22,troubleshoot,BM25 (영어 번역 질문),2.0
+Q23,spec,BM25 (영어 번역 질문),1.0
+Q24,spec,BM25 (영어 번역 질문),6.0
+Q25,spec,BM25 (영어 번역 질문),
+Q26,troubleshoot,BM25 (영어 번역 질문),1.0
+Q27,troubleshoot,BM25 (영어 번역 질문),10.0
+Q28,troubleshoot,BM25 (영어 번역 질문),2.0
+Q29,spec,BM25 (영어 번역 질문),1.0
+Q30,spec,BM25 (영어 번역 질문),1.0
+Q31,concept,BM25 (영어 번역 질문),1.0
+Q32,spec,BM25 (영어 번역 질문),
+Q33,spec,BM25 (영어 번역 질문),1.0
+Q34,troubleshoot,BM25 (영어 번역 질문),1.0
+Q35,procedure,BM25 (영어 번역 질문),
+Q36,troubleshoot,BM25 (영어 번역 질문),1.0
+Q37,spec,BM25 (영어 번역 질문),2.0
+Q38,spec,BM25 (영어 번역 질문),1.0
+Q39,troubleshoot,BM25 (영어 번역 질문),1.0
+Q40,concept,BM25 (영어 번역 질문),1.0
+Q01,spec,Dense (한국어 질문),4.0
+Q02,spec,Dense (한국어 질문),2.0
+Q03,spec,Dense (한국어 질문),2.0
+Q04,spec,Dense (한국어 질문),1.0
+Q05,spec,Dense (한국어 질문),1.0
+Q06,spec,Dense (한국어 질문),
+Q07,spec,Dense (한국어 질문),1.0
+Q08,procedure,Dense (한국어 질문),1.0
+Q09,concept,Dense (한국어 질문),1.0
+Q10,spec,Dense (한국어 질문),8.0
+Q11,spec,Dense (한국어 질문),1.0
+Q12,spec,Dense (한국어 질문),1.0
+Q13,spec,Dense (한국어 질문),1.0
+Q14,spec,Dense (한국어 질문),1.0
+Q15,spec,Dense (한국어 질문),1.0
+Q16,spec,Dense (한국어 질문),1.0
+Q17,procedure,Dense (한국어 질문),1.0
+Q18,spec,Dense (한국어 질문),1.0
+Q19,concept,Dense (한국어 질문),2.0
+Q20,spec,Dense (한국어 질문),1.0
+Q21,procedure,Dense (한국어 질문),5.0
+Q22,troubleshoot,Dense (한국어 질문),2.0
+Q23,spec,Dense (한국어 질문),1.0
+Q24,spec,Dense (한국어 질문),3.0
+Q25,spec,Dense (한국어 질문),6.0
+Q26,troubleshoot,Dense (한국어 질문),
+Q27,troubleshoot,Dense (한국어 질문),4.0
+Q28,troubleshoot,Dense (한국어 질문),6.0
+Q29,spec,Dense (한국어 질문),1.0
+Q30,spec,Dense (한국어 질문),1.0
+Q31,concept,Dense (한국어 질문),1.0
+Q32,spec,Dense (한국어 질문),4.0
+Q33,spec,Dense (한국어 질문),3.0
+Q34,troubleshoot,Dense (한국어 질문),3.0
+Q35,procedure,Dense (한국어 질문),1.0
+Q36,troubleshoot,Dense (한국어 질문),3.0
+Q37,spec,Dense (한국어 질문),1.0
+Q38,spec,Dense (한국어 질문),1.0
+Q39,troubleshoot,Dense (한국어 질문),1.0
+Q40,concept,Dense (한국어 질문),1.0
+Q01,spec,Dense (영어 번역 질문),3.0
+Q02,spec,Dense (영어 번역 질문),6.0
+Q03,spec,Dense (영어 번역 질문),2.0
+Q04,spec,Dense (영어 번역 질문),1.0
+Q05,spec,Dense (영어 번역 질문),1.0
+Q06,spec,Dense (영어 번역 질문),4.0
+Q07,spec,Dense (영어 번역 질문),1.0
+Q08,procedure,Dense (영어 번역 질문),2.0
+Q09,concept,Dense (영어 번역 질문),1.0
+Q10,spec,Dense (영어 번역 질문),2.0
+Q11,spec,Dense (영어 번역 질문),2.0
+Q12,spec,Dense (영어 번역 질문),9.0
+Q13,spec,Dense (영어 번역 질문),1.0
+Q14,spec,Dense (영어 번역 질문),1.0
+Q15,spec,Dense (영어 번역 질문),1.0
+Q16,spec,Dense (영어 번역 질문),1.0
+Q17,procedure,Dense (영어 번역 질문),2.0
+Q18,spec,Dense (영어 번역 질문),1.0
+Q19,concept,Dense (영어 번역 질문),2.0
+Q20,spec,Dense (영어 번역 질문),1.0
+Q21,procedure,Dense (영어 번역 질문),2.0
+Q22,troubleshoot,Dense (영어 번역 질문),
+Q23,spec,Dense (영어 번역 질문),1.0
+Q24,spec,Dense (영어 번역 질문),1.0
+Q25,spec,Dense (영어 번역 질문),6.0
+Q26,troubleshoot,Dense (영어 번역 질문),5.0
+Q27,troubleshoot,Dense (영어 번역 질문),1.0
+Q28,troubleshoot,Dense (영어 번역 질문),1.0
+Q29,spec,Dense (영어 번역 질문),2.0
+Q30,spec,Dense (영어 번역 질문),1.0
+Q31,concept,Dense (영어 번역 질문),1.0
+Q32,spec,Dense (영어 번역 질문),5.0
+Q33,spec,Dense (영어 번역 질문),4.0
+Q34,troubleshoot,Dense (영어 번역 질문),1.0
+Q35,procedure,Dense (영어 번역 질문),1.0
+Q36,troubleshoot,Dense (영어 번역 질문),1.0
+Q37,spec,Dense (영어 번역 질문),1.0
+Q38,spec,Dense (영어 번역 질문),1.0
+Q39,troubleshoot,Dense (영어 번역 질문),1.0
+Q40,concept,Dense (영어 번역 질문),1.0
+Q01,spec,Hybrid (BM25-영어 + Dense-한국어),9.0
+Q02,spec,Hybrid (BM25-영어 + Dense-한국어),1.0
+Q03,spec,Hybrid (BM25-영어 + Dense-한국어),1.0
+Q04,spec,Hybrid (BM25-영어 + Dense-한국어),1.0
+Q05,spec,Hybrid (BM25-영어 + Dense-한국어),1.0
+Q06,spec,Hybrid (BM25-영어 + Dense-한국어),
+Q07,spec,Hybrid (BM25-영어 + Dense-한국어),1.0
+Q08,procedure,Hybrid (BM25-영어 + Dense-한국어),2.0
+Q09,concept,Hybrid (BM25-영어 + Dense-한국어),1.0
+Q10,spec,Hybrid (BM25-영어 + Dense-한국어),
+Q11,spec,Hybrid (BM25-영어 + Dense-한국어),1.0
+Q12,spec,Hybrid (BM25-영어 + Dense-한국어),3.0
+Q13,spec,Hybrid (BM25-영어 + Dense-한국어),1.0
+Q14,spec,Hybrid (BM25-영어 + Dense-한국어),1.0
+Q15,spec,Hybrid (BM25-영어 + Dense-한국어),1.0
+Q16,spec,Hybrid (BM25-영어 + Dense-한국어),1.0
+Q17,procedure,Hybrid (BM25-영어 + Dense-한국어),1.0
+Q18,spec,Hybrid (BM25-영어 + Dense-한국어),1.0
+Q19,concept,Hybrid (BM25-영어 + Dense-한국어),2.0
+Q20,spec,Hybrid (BM25-영어 + Dense-한국어),1.0
+Q21,procedure,Hybrid (BM25-영어 + Dense-한국어),1.0
+Q22,troubleshoot,Hybrid (BM25-영어 + Dense-한국어),1.0
+Q23,spec,Hybrid (BM25-영어 + Dense-한국어),1.0
+Q24,spec,Hybrid (BM25-영어 + Dense-한국어),6.0
+Q25,spec,Hybrid (BM25-영어 + Dense-한국어),
+Q26,troubleshoot,Hybrid (BM25-영어 + Dense-한국어),4.0
+Q27,troubleshoot,Hybrid (BM25-영어 + Dense-한국어),1.0
+Q28,troubleshoot,Hybrid (BM25-영어 + Dense-한국어),2.0
+Q29,spec,Hybrid (BM25-영어 + Dense-한국어),1.0
+Q30,spec,Hybrid (BM25-영어 + Dense-한국어),1.0
+Q31,concept,Hybrid (BM25-영어 + Dense-한국어),1.0
+Q32,spec,Hybrid (BM25-영어 + Dense-한국어),7.0
+Q33,spec,Hybrid (BM25-영어 + Dense-한국어),1.0
+Q34,troubleshoot,Hybrid (BM25-영어 + Dense-한국어),1.0
+Q35,procedure,Hybrid (BM25-영어 + Dense-한국어),7.0
+Q36,troubleshoot,Hybrid (BM25-영어 + Dense-한국어),1.0
+Q37,spec,Hybrid (BM25-영어 + Dense-한국어),2.0
+Q38,spec,Hybrid (BM25-영어 + Dense-한국어),1.0
+Q39,troubleshoot,Hybrid (BM25-영어 + Dense-한국어),1.0
+Q40,concept,Hybrid (BM25-영어 + Dense-한국어),1.0

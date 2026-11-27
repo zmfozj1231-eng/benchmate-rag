@@ -1,0 +1,7 @@
+# 제조사 문서(저작물)와 그 파생 텍스트는 올리지 않는다. src/download.py 로 재수집.
+data/raw/
+data/chunks.jsonl
+data/emb_*.npy
+__pycache__/
+*.pyc
+report/*_filled.html
