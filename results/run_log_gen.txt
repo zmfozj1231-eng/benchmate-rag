@@ -247,3 +247,9 @@ RAG retriever: Dense (영어 번역 질문)
 Q01 (159s) Meadowlark 1920x1200 SLM의 픽셀 피치가 얼마야?
   -> 1920 x 1200 Spatial Light Modulator
 Pixel Pitch: 8.0 x 8.0 µm [3]
+Q02 (145s) Meadowlark 1920x1200 SLM의 필 팩터(fill factor)는 몇 퍼센트야?
+  -> 문서에서 찾을 수 없습니다.
+Q03 (149s) Meadowlark 1920x1200 SLM에서 E-시리즈와 S-시리즈는 비트 깊이가 어떻게 달라?
+  -> 문서에서 찾을 수 없습니다.
+Q04 (202s) Meadowlark 1920x1200 SLM을 532 nm에서 쓰면 (400-800 nm AR 코팅 기준) 액정 응답 시간이 얼마나 돼?
+  -> [1] Meadowlark 1920x1200 SLM을 532 nm에서 쓰면 (400-800 nm AR 코팅 기준) 액정 응답 시간은 ≤ 15.0 ms입니다.

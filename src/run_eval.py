@@ -112,6 +112,9 @@ MODELS = {"1.5b": "Qwen/Qwen2.5-1.5B-Instruct", "3b": "Qwen/Qwen2.5-3B-Instruct"
 
 
 def stage_generate(mode, size="1.5b"):
+    if (RES / f"skip_{mode}_{size}").exists():   # 시간 제약으로 생략한 설정 (보고서에 명시)
+        print("skip", mode, size)
+        return
     from llm import LLM
     chunks, qa = load_chunks(), load_qa()
     p = RES / f"answers_{mode}_{size}.json"

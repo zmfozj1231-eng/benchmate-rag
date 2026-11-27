@@ -100,8 +100,8 @@ def hit_split(size):
     return len(h), h.correct.mean(), h.refuse.mean()
 
 
-MODELS = [m for m in ["Qwen2.5-1.5B", "Qwen2.5-3B"] if not gen.empty and (gen.model == m).sum() == 2]
-HAS3B = "Qwen2.5-3B" in MODELS
+MODELS = [m for m in ["Qwen2.5-1.5B", "Qwen2.5-3B"] if not gen.empty and (gen.model == m).sum() >= 1]
+HAS3B = "Qwen2.5-3B" in MODELS          # 3B 는 시간 제약으로 RAG 조건만 실행
 
 
 def table_generation():
@@ -148,7 +148,7 @@ RAG를 적용하면 정답률이 {pct(G(r15, "RAG", "정답률 (답 있는 40문
 RAG는 같은 10문항에서 {pct(G(r15, "RAG", "올바른 거부율 (답 없는 10문항)"))}를 "문서에서 찾을 수 없습니다"로 거부하였다. Step 1에서 제기한 P4(출처 없는 그럴듯한 답)를 RAG 구조가 직접 막는다는 점이 확인되었다.</p>
 {table_generation()}
 <p class="cap">표 4. 생성 조건별 결과. 정답률은 채점 키워드 포함 여부로 자동 판정. 근거 정확도는 답변의 [n] 표기 중 정답 쪽을 가리키는 것이 있는 비율(답 있는 40문항 기준). 평균 생성 시간은 다른 연구 작업과 CPU를 함께 쓰는 환경에서 측정.</p>
-<figure><img src="../results/figures/fig3_generation.png" style="width:{'96' if HAS3B else '62'}%"><div class="cap">그림 3. LLM 단독과 RAG의 정답률·거부율 비교{" (모델 크기별)" if HAS3B else ""}.</div></figure>
+<figure><img src="../results/figures/fig3_generation.png" style="width:62%"><div class="cap">그림 3. Qwen2.5-1.5B의 LLM 단독과 RAG 비교.</div></figure>
 <p>그러나 1.5B 모델은 반대 방향의 실패도 많았다. 답이 있는 40문항 중 {pct(G(r15, "RAG", "잘못된 거부율 (답 있는 40문항)"))}를 거부했고, 근거 번호를 붙인 답변은 {pct(G(r15, "RAG", "근거 표기율"))}에 불과했다.
 실패의 원인을 검색과 생성으로 나누기 위해, 정답 쪽이 상위 4개 구절 안에 실제로 들어간 {n_hit}문항만 따로 보았다. 이 문항들에서도 정답률은 {pct(acc_hit)}였고 {pct(ref_hit)}는 거부였다.
 즉 프로토타입의 병목은 검색이 아니라, 주어진 구절에서 답을 읽어 내는 생성 단계에 있다.
@@ -167,10 +167,15 @@ def gen_3b_paragraph():
     if not HAS3B:
         return ""
     n_hit, acc_hit, ref_hit = hit_split("3b")
-    return f"""<p>모델 크기의 효과를 보기 위해 같은 파이프라인에서 생성 모델만 Qwen2.5-3B-Instruct로 바꿔 실험하였다.
-3B 모델의 RAG 정답률은 {pct(G("Qwen2.5-3B", "RAG", "정답률 (답 있는 40문항)"))}, 잘못된 거부율은 {pct(G("Qwen2.5-3B", "RAG", "잘못된 거부율 (답 있는 40문항)"))}, 답 없는 질문의 올바른 거부율은 {pct(G("Qwen2.5-3B", "RAG", "올바른 거부율 (답 없는 10문항)"))}, 근거 표기율은 {pct(G("Qwen2.5-3B", "RAG", "근거 표기율"))}였다.
-정답 쪽이 검색된 {n_hit}문항에서의 정답률은 {pct(acc_hit)}(거부 {pct(ref_hit)})였다. 문서 없이 3B 모델만 쓴 경우의 정답률은 {pct(G("Qwen2.5-3B", "LLM", "정답률 (답 있는 40문항)"))}, 올바른 거부율은 {pct(G("Qwen2.5-3B", "LLM", "올바른 거부율 (답 없는 10문항)"))}였다.
-{{GEN3B_COMMENT}}</p>"""
+    g3 = lambda c: G("Qwen2.5-3B", "RAG", c)
+    g1 = lambda c: G("Qwen2.5-1.5B", "RAG", c)
+    return f"""<p>모델 크기의 효과를 보기 위해 같은 검색 결과를 쓰고 생성 모델만 Qwen2.5-3B-Instruct로 바꿔 실험하였다(답변당 평균 {g3("평균 생성 시간(s)"):.0f}초가 걸려, 3B의 LLM 단독 조건은 시간 제약으로 생략하였다).
+3B 모델의 RAG 정답률은 {pct(g3("정답률 (답 있는 40문항)"))}(1.5B: {pct(g1("정답률 (답 있는 40문항)"))}), 잘못된 거부율은 {pct(g3("잘못된 거부율 (답 있는 40문항)"))}(1.5B: {pct(g1("잘못된 거부율 (답 있는 40문항)"))}),
+답 없는 질문의 올바른 거부율은 {pct(g3("올바른 거부율 (답 없는 10문항)"))}, 근거 표기율은 {pct(g3("근거 표기율"))}, 근거 정확도는 {pct(g3("근거 정확도"))}였다.
+정답 쪽이 검색된 {n_hit}문항만 보면 3B의 정답률은 {pct(acc_hit)}, 거부율은 {pct(ref_hit)}였다. {GEN3B_COMMENT}</p>"""
+
+
+GEN3B_COMMENT = ""
 
 
 DISCUSSION = f"""
