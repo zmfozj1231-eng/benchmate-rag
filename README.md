@@ -47,3 +47,23 @@ python src/make_figures.py           # 그림
 
 장비 문서는 각 제조사의 저작물이므로 PDF와 추출 텍스트는 저장소에 포함하지 않는다.
 `src/sources.py`의 공개 URL에서 `src/download.py`로 다시 받을 수 있다.
+
+## Step 3 (서비스 고도화): 데이터 확장 + 미세 튜닝
+
+```bash
+python src/ingest_tables.py          # 표를 행 단위 문장으로 -> data/chunks_v2.jsonl (344 + 106 표 구절)
+python src/step3.py emb_train        # 합성 질문 74쌍(data/synth_train.jsonl)으로 multilingual-e5-small 대조 학습
+python src/step3.py retrieval        # v1/v2 말뭉치 x BM25/Dense/Hybrid 비교 -> 생성용 검색기 선택
+python src/step3.py sft_data         # 근거 답변 74 + 거부 30 SFT 데이터 -> data/sft_train.jsonl
+python src/step3.py lora_train       # Qwen2.5-1.5B LoRA (r=8, 1 epoch, CPU)
+python src/step3.py generate base    # 검색 개선만
+python src/step3.py generate lora    # 검색 개선 + LoRA
+python src/step3.py score
+python src/make_figures_step3.py
+python report/step3/build_step3.py <GitHub URL>
+```
+
+- 평가 50문항(`data/qa_eval.jsonl`)의 정답 쪽은 학습 데이터에서 제외했다.
+- 합성 질문·답은 LLM(Claude)으로 문서 구절에서 생성했고, 답의 수치가 원문에 있는지 스크립트로 확인했다.
+- 학습된 모델(`models/`)은 용량 때문에 저장소에 넣지 않았다. 위 명령으로 다시 만들 수 있다.
+- 결과: `results/step3/`, 보고서: `report/step3/1102643012.pdf`

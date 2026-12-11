@@ -1,0 +1,2 @@
+trainable params: 2,179,072 || all params: 1,545,893,376 || trainable%: 0.1410
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.

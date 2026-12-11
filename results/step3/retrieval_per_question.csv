@@ -1,0 +1,401 @@
+﻿qid,type,setting,rank
+Q01,spec,v1 · BM25 (영어 번역),
+Q02,spec,v1 · BM25 (영어 번역),2.0
+Q03,spec,v1 · BM25 (영어 번역),1.0
+Q04,spec,v1 · BM25 (영어 번역),1.0
+Q05,spec,v1 · BM25 (영어 번역),1.0
+Q06,spec,v1 · BM25 (영어 번역),
+Q07,spec,v1 · BM25 (영어 번역),1.0
+Q08,procedure,v1 · BM25 (영어 번역),3.0
+Q09,concept,v1 · BM25 (영어 번역),1.0
+Q10,spec,v1 · BM25 (영어 번역),
+Q11,spec,v1 · BM25 (영어 번역),2.0
+Q12,spec,v1 · BM25 (영어 번역),4.0
+Q13,spec,v1 · BM25 (영어 번역),1.0
+Q14,spec,v1 · BM25 (영어 번역),5.0
+Q15,spec,v1 · BM25 (영어 번역),1.0
+Q16,spec,v1 · BM25 (영어 번역),1.0
+Q17,procedure,v1 · BM25 (영어 번역),3.0
+Q18,spec,v1 · BM25 (영어 번역),1.0
+Q19,concept,v1 · BM25 (영어 번역),1.0
+Q20,spec,v1 · BM25 (영어 번역),3.0
+Q21,procedure,v1 · BM25 (영어 번역),1.0
+Q22,troubleshoot,v1 · BM25 (영어 번역),2.0
+Q23,spec,v1 · BM25 (영어 번역),1.0
+Q24,spec,v1 · BM25 (영어 번역),6.0
+Q25,spec,v1 · BM25 (영어 번역),
+Q26,troubleshoot,v1 · BM25 (영어 번역),1.0
+Q27,troubleshoot,v1 · BM25 (영어 번역),10.0
+Q28,troubleshoot,v1 · BM25 (영어 번역),2.0
+Q29,spec,v1 · BM25 (영어 번역),1.0
+Q30,spec,v1 · BM25 (영어 번역),1.0
+Q31,concept,v1 · BM25 (영어 번역),1.0
+Q32,spec,v1 · BM25 (영어 번역),
+Q33,spec,v1 · BM25 (영어 번역),1.0
+Q34,troubleshoot,v1 · BM25 (영어 번역),1.0
+Q35,procedure,v1 · BM25 (영어 번역),
+Q36,troubleshoot,v1 · BM25 (영어 번역),1.0
+Q37,spec,v1 · BM25 (영어 번역),2.0
+Q38,spec,v1 · BM25 (영어 번역),1.0
+Q39,troubleshoot,v1 · BM25 (영어 번역),1.0
+Q40,concept,v1 · BM25 (영어 번역),1.0
+Q01,spec,v1 · Dense 기본 e5 (한국어),4.0
+Q02,spec,v1 · Dense 기본 e5 (한국어),2.0
+Q03,spec,v1 · Dense 기본 e5 (한국어),2.0
+Q04,spec,v1 · Dense 기본 e5 (한국어),1.0
+Q05,spec,v1 · Dense 기본 e5 (한국어),1.0
+Q06,spec,v1 · Dense 기본 e5 (한국어),
+Q07,spec,v1 · Dense 기본 e5 (한국어),1.0
+Q08,procedure,v1 · Dense 기본 e5 (한국어),1.0
+Q09,concept,v1 · Dense 기본 e5 (한국어),1.0
+Q10,spec,v1 · Dense 기본 e5 (한국어),8.0
+Q11,spec,v1 · Dense 기본 e5 (한국어),1.0
+Q12,spec,v1 · Dense 기본 e5 (한국어),1.0
+Q13,spec,v1 · Dense 기본 e5 (한국어),1.0
+Q14,spec,v1 · Dense 기본 e5 (한국어),1.0
+Q15,spec,v1 · Dense 기본 e5 (한국어),1.0
+Q16,spec,v1 · Dense 기본 e5 (한국어),1.0
+Q17,procedure,v1 · Dense 기본 e5 (한국어),1.0
+Q18,spec,v1 · Dense 기본 e5 (한국어),1.0
+Q19,concept,v1 · Dense 기본 e5 (한국어),2.0
+Q20,spec,v1 · Dense 기본 e5 (한국어),1.0
+Q21,procedure,v1 · Dense 기본 e5 (한국어),5.0
+Q22,troubleshoot,v1 · Dense 기본 e5 (한국어),2.0
+Q23,spec,v1 · Dense 기본 e5 (한국어),1.0
+Q24,spec,v1 · Dense 기본 e5 (한국어),3.0
+Q25,spec,v1 · Dense 기본 e5 (한국어),6.0
+Q26,troubleshoot,v1 · Dense 기본 e5 (한국어),
+Q27,troubleshoot,v1 · Dense 기본 e5 (한국어),4.0
+Q28,troubleshoot,v1 · Dense 기본 e5 (한국어),6.0
+Q29,spec,v1 · Dense 기본 e5 (한국어),1.0
+Q30,spec,v1 · Dense 기본 e5 (한국어),1.0
+Q31,concept,v1 · Dense 기본 e5 (한국어),1.0
+Q32,spec,v1 · Dense 기본 e5 (한국어),4.0
+Q33,spec,v1 · Dense 기본 e5 (한국어),3.0
+Q34,troubleshoot,v1 · Dense 기본 e5 (한국어),3.0
+Q35,procedure,v1 · Dense 기본 e5 (한국어),1.0
+Q36,troubleshoot,v1 · Dense 기본 e5 (한국어),3.0
+Q37,spec,v1 · Dense 기본 e5 (한국어),1.0
+Q38,spec,v1 · Dense 기본 e5 (한국어),1.0
+Q39,troubleshoot,v1 · Dense 기본 e5 (한국어),1.0
+Q40,concept,v1 · Dense 기본 e5 (한국어),1.0
+Q01,spec,v1 · Hybrid (BM25 영어 + 기본 e5),9.0
+Q02,spec,v1 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q03,spec,v1 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q04,spec,v1 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q05,spec,v1 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q06,spec,v1 · Hybrid (BM25 영어 + 기본 e5),
+Q07,spec,v1 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q08,procedure,v1 · Hybrid (BM25 영어 + 기본 e5),2.0
+Q09,concept,v1 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q10,spec,v1 · Hybrid (BM25 영어 + 기본 e5),
+Q11,spec,v1 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q12,spec,v1 · Hybrid (BM25 영어 + 기본 e5),3.0
+Q13,spec,v1 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q14,spec,v1 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q15,spec,v1 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q16,spec,v1 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q17,procedure,v1 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q18,spec,v1 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q19,concept,v1 · Hybrid (BM25 영어 + 기본 e5),2.0
+Q20,spec,v1 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q21,procedure,v1 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q22,troubleshoot,v1 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q23,spec,v1 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q24,spec,v1 · Hybrid (BM25 영어 + 기본 e5),6.0
+Q25,spec,v1 · Hybrid (BM25 영어 + 기본 e5),
+Q26,troubleshoot,v1 · Hybrid (BM25 영어 + 기본 e5),4.0
+Q27,troubleshoot,v1 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q28,troubleshoot,v1 · Hybrid (BM25 영어 + 기본 e5),2.0
+Q29,spec,v1 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q30,spec,v1 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q31,concept,v1 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q32,spec,v1 · Hybrid (BM25 영어 + 기본 e5),7.0
+Q33,spec,v1 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q34,troubleshoot,v1 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q35,procedure,v1 · Hybrid (BM25 영어 + 기본 e5),7.0
+Q36,troubleshoot,v1 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q37,spec,v1 · Hybrid (BM25 영어 + 기본 e5),2.0
+Q38,spec,v1 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q39,troubleshoot,v1 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q40,concept,v1 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q01,spec,v1 · Dense 튜닝 e5 (한국어),2.0
+Q02,spec,v1 · Dense 튜닝 e5 (한국어),5.0
+Q03,spec,v1 · Dense 튜닝 e5 (한국어),1.0
+Q04,spec,v1 · Dense 튜닝 e5 (한국어),1.0
+Q05,spec,v1 · Dense 튜닝 e5 (한국어),1.0
+Q06,spec,v1 · Dense 튜닝 e5 (한국어),
+Q07,spec,v1 · Dense 튜닝 e5 (한국어),1.0
+Q08,procedure,v1 · Dense 튜닝 e5 (한국어),1.0
+Q09,concept,v1 · Dense 튜닝 e5 (한국어),1.0
+Q10,spec,v1 · Dense 튜닝 e5 (한국어),6.0
+Q11,spec,v1 · Dense 튜닝 e5 (한국어),1.0
+Q12,spec,v1 · Dense 튜닝 e5 (한국어),2.0
+Q13,spec,v1 · Dense 튜닝 e5 (한국어),1.0
+Q14,spec,v1 · Dense 튜닝 e5 (한국어),1.0
+Q15,spec,v1 · Dense 튜닝 e5 (한국어),1.0
+Q16,spec,v1 · Dense 튜닝 e5 (한국어),1.0
+Q17,procedure,v1 · Dense 튜닝 e5 (한국어),1.0
+Q18,spec,v1 · Dense 튜닝 e5 (한국어),1.0
+Q19,concept,v1 · Dense 튜닝 e5 (한국어),2.0
+Q20,spec,v1 · Dense 튜닝 e5 (한국어),2.0
+Q21,procedure,v1 · Dense 튜닝 e5 (한국어),7.0
+Q22,troubleshoot,v1 · Dense 튜닝 e5 (한국어),7.0
+Q23,spec,v1 · Dense 튜닝 e5 (한국어),1.0
+Q24,spec,v1 · Dense 튜닝 e5 (한국어),1.0
+Q25,spec,v1 · Dense 튜닝 e5 (한국어),3.0
+Q26,troubleshoot,v1 · Dense 튜닝 e5 (한국어),9.0
+Q27,troubleshoot,v1 · Dense 튜닝 e5 (한국어),
+Q28,troubleshoot,v1 · Dense 튜닝 e5 (한국어),
+Q29,spec,v1 · Dense 튜닝 e5 (한국어),1.0
+Q30,spec,v1 · Dense 튜닝 e5 (한국어),6.0
+Q31,concept,v1 · Dense 튜닝 e5 (한국어),1.0
+Q32,spec,v1 · Dense 튜닝 e5 (한국어),3.0
+Q33,spec,v1 · Dense 튜닝 e5 (한국어),4.0
+Q34,troubleshoot,v1 · Dense 튜닝 e5 (한국어),2.0
+Q35,procedure,v1 · Dense 튜닝 e5 (한국어),1.0
+Q36,troubleshoot,v1 · Dense 튜닝 e5 (한국어),2.0
+Q37,spec,v1 · Dense 튜닝 e5 (한국어),6.0
+Q38,spec,v1 · Dense 튜닝 e5 (한국어),1.0
+Q39,troubleshoot,v1 · Dense 튜닝 e5 (한국어),1.0
+Q40,concept,v1 · Dense 튜닝 e5 (한국어),2.0
+Q01,spec,v1 · Hybrid (BM25 영어 + 튜닝 e5),5.0
+Q02,spec,v1 · Hybrid (BM25 영어 + 튜닝 e5),2.0
+Q03,spec,v1 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q04,spec,v1 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q05,spec,v1 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q06,spec,v1 · Hybrid (BM25 영어 + 튜닝 e5),
+Q07,spec,v1 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q08,procedure,v1 · Hybrid (BM25 영어 + 튜닝 e5),2.0
+Q09,concept,v1 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q10,spec,v1 · Hybrid (BM25 영어 + 튜닝 e5),
+Q11,spec,v1 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q12,spec,v1 · Hybrid (BM25 영어 + 튜닝 e5),3.0
+Q13,spec,v1 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q14,spec,v1 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q15,spec,v1 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q16,spec,v1 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q17,procedure,v1 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q18,spec,v1 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q19,concept,v1 · Hybrid (BM25 영어 + 튜닝 e5),2.0
+Q20,spec,v1 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q21,procedure,v1 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q22,troubleshoot,v1 · Hybrid (BM25 영어 + 튜닝 e5),4.0
+Q23,spec,v1 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q24,spec,v1 · Hybrid (BM25 영어 + 튜닝 e5),2.0
+Q25,spec,v1 · Hybrid (BM25 영어 + 튜닝 e5),6.0
+Q26,troubleshoot,v1 · Hybrid (BM25 영어 + 튜닝 e5),4.0
+Q27,troubleshoot,v1 · Hybrid (BM25 영어 + 튜닝 e5),
+Q28,troubleshoot,v1 · Hybrid (BM25 영어 + 튜닝 e5),3.0
+Q29,spec,v1 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q30,spec,v1 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q31,concept,v1 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q32,spec,v1 · Hybrid (BM25 영어 + 튜닝 e5),6.0
+Q33,spec,v1 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q34,troubleshoot,v1 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q35,procedure,v1 · Hybrid (BM25 영어 + 튜닝 e5),8.0
+Q36,troubleshoot,v1 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q37,spec,v1 · Hybrid (BM25 영어 + 튜닝 e5),3.0
+Q38,spec,v1 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q39,troubleshoot,v1 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q40,concept,v1 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q01,spec,v2 · BM25 (영어 번역),
+Q02,spec,v2 · BM25 (영어 번역),2.0
+Q03,spec,v2 · BM25 (영어 번역),1.0
+Q04,spec,v2 · BM25 (영어 번역),1.0
+Q05,spec,v2 · BM25 (영어 번역),1.0
+Q06,spec,v2 · BM25 (영어 번역),2.0
+Q07,spec,v2 · BM25 (영어 번역),1.0
+Q08,procedure,v2 · BM25 (영어 번역),3.0
+Q09,concept,v2 · BM25 (영어 번역),1.0
+Q10,spec,v2 · BM25 (영어 번역),
+Q11,spec,v2 · BM25 (영어 번역),2.0
+Q12,spec,v2 · BM25 (영어 번역),4.0
+Q13,spec,v2 · BM25 (영어 번역),1.0
+Q14,spec,v2 · BM25 (영어 번역),5.0
+Q15,spec,v2 · BM25 (영어 번역),1.0
+Q16,spec,v2 · BM25 (영어 번역),1.0
+Q17,procedure,v2 · BM25 (영어 번역),3.0
+Q18,spec,v2 · BM25 (영어 번역),1.0
+Q19,concept,v2 · BM25 (영어 번역),1.0
+Q20,spec,v2 · BM25 (영어 번역),1.0
+Q21,procedure,v2 · BM25 (영어 번역),1.0
+Q22,troubleshoot,v2 · BM25 (영어 번역),2.0
+Q23,spec,v2 · BM25 (영어 번역),1.0
+Q24,spec,v2 · BM25 (영어 번역),4.0
+Q25,spec,v2 · BM25 (영어 번역),
+Q26,troubleshoot,v2 · BM25 (영어 번역),1.0
+Q27,troubleshoot,v2 · BM25 (영어 번역),
+Q28,troubleshoot,v2 · BM25 (영어 번역),2.0
+Q29,spec,v2 · BM25 (영어 번역),1.0
+Q30,spec,v2 · BM25 (영어 번역),1.0
+Q31,concept,v2 · BM25 (영어 번역),2.0
+Q32,spec,v2 · BM25 (영어 번역),
+Q33,spec,v2 · BM25 (영어 번역),1.0
+Q34,troubleshoot,v2 · BM25 (영어 번역),1.0
+Q35,procedure,v2 · BM25 (영어 번역),
+Q36,troubleshoot,v2 · BM25 (영어 번역),1.0
+Q37,spec,v2 · BM25 (영어 번역),2.0
+Q38,spec,v2 · BM25 (영어 번역),1.0
+Q39,troubleshoot,v2 · BM25 (영어 번역),1.0
+Q40,concept,v2 · BM25 (영어 번역),1.0
+Q01,spec,v2 · Dense 기본 e5 (한국어),1.0
+Q02,spec,v2 · Dense 기본 e5 (한국어),1.0
+Q03,spec,v2 · Dense 기본 e5 (한국어),2.0
+Q04,spec,v2 · Dense 기본 e5 (한국어),1.0
+Q05,spec,v2 · Dense 기본 e5 (한국어),5.0
+Q06,spec,v2 · Dense 기본 e5 (한국어),1.0
+Q07,spec,v2 · Dense 기본 e5 (한국어),2.0
+Q08,procedure,v2 · Dense 기본 e5 (한국어),8.0
+Q09,concept,v2 · Dense 기본 e5 (한국어),1.0
+Q10,spec,v2 · Dense 기본 e5 (한국어),1.0
+Q11,spec,v2 · Dense 기본 e5 (한국어),2.0
+Q12,spec,v2 · Dense 기본 e5 (한국어),4.0
+Q13,spec,v2 · Dense 기본 e5 (한국어),2.0
+Q14,spec,v2 · Dense 기본 e5 (한국어),4.0
+Q15,spec,v2 · Dense 기본 e5 (한국어),1.0
+Q16,spec,v2 · Dense 기본 e5 (한국어),8.0
+Q17,procedure,v2 · Dense 기본 e5 (한국어),1.0
+Q18,spec,v2 · Dense 기본 e5 (한국어),3.0
+Q19,concept,v2 · Dense 기본 e5 (한국어),5.0
+Q20,spec,v2 · Dense 기본 e5 (한국어),1.0
+Q21,procedure,v2 · Dense 기본 e5 (한국어),
+Q22,troubleshoot,v2 · Dense 기본 e5 (한국어),
+Q23,spec,v2 · Dense 기본 e5 (한국어),1.0
+Q24,spec,v2 · Dense 기본 e5 (한국어),
+Q25,spec,v2 · Dense 기본 e5 (한국어),4.0
+Q26,troubleshoot,v2 · Dense 기본 e5 (한국어),8.0
+Q27,troubleshoot,v2 · Dense 기본 e5 (한국어),
+Q28,troubleshoot,v2 · Dense 기본 e5 (한국어),
+Q29,spec,v2 · Dense 기본 e5 (한국어),4.0
+Q30,spec,v2 · Dense 기본 e5 (한국어),2.0
+Q31,concept,v2 · Dense 기본 e5 (한국어),4.0
+Q32,spec,v2 · Dense 기본 e5 (한국어),1.0
+Q33,spec,v2 · Dense 기본 e5 (한국어),1.0
+Q34,troubleshoot,v2 · Dense 기본 e5 (한국어),
+Q35,procedure,v2 · Dense 기본 e5 (한국어),1.0
+Q36,troubleshoot,v2 · Dense 기본 e5 (한국어),8.0
+Q37,spec,v2 · Dense 기본 e5 (한국어),3.0
+Q38,spec,v2 · Dense 기본 e5 (한국어),
+Q39,troubleshoot,v2 · Dense 기본 e5 (한국어),1.0
+Q40,concept,v2 · Dense 기본 e5 (한국어),9.0
+Q01,spec,v2 · Hybrid (BM25 영어 + 기본 e5),4.0
+Q02,spec,v2 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q03,spec,v2 · Hybrid (BM25 영어 + 기본 e5),2.0
+Q04,spec,v2 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q05,spec,v2 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q06,spec,v2 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q07,spec,v2 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q08,procedure,v2 · Hybrid (BM25 영어 + 기본 e5),5.0
+Q09,concept,v2 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q10,spec,v2 · Hybrid (BM25 영어 + 기본 e5),3.0
+Q11,spec,v2 · Hybrid (BM25 영어 + 기본 e5),3.0
+Q12,spec,v2 · Hybrid (BM25 영어 + 기본 e5),7.0
+Q13,spec,v2 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q14,spec,v2 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q15,spec,v2 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q16,spec,v2 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q17,procedure,v2 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q18,spec,v2 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q19,concept,v2 · Hybrid (BM25 영어 + 기본 e5),2.0
+Q20,spec,v2 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q21,procedure,v2 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q22,troubleshoot,v2 · Hybrid (BM25 영어 + 기본 e5),3.0
+Q23,spec,v2 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q24,spec,v2 · Hybrid (BM25 영어 + 기본 e5),7.0
+Q25,spec,v2 · Hybrid (BM25 영어 + 기본 e5),8.0
+Q26,troubleshoot,v2 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q27,troubleshoot,v2 · Hybrid (BM25 영어 + 기본 e5),
+Q28,troubleshoot,v2 · Hybrid (BM25 영어 + 기본 e5),3.0
+Q29,spec,v2 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q30,spec,v2 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q31,concept,v2 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q32,spec,v2 · Hybrid (BM25 영어 + 기본 e5),3.0
+Q33,spec,v2 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q34,troubleshoot,v2 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q35,procedure,v2 · Hybrid (BM25 영어 + 기본 e5),6.0
+Q36,troubleshoot,v2 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q37,spec,v2 · Hybrid (BM25 영어 + 기본 e5),2.0
+Q38,spec,v2 · Hybrid (BM25 영어 + 기본 e5),2.0
+Q39,troubleshoot,v2 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q40,concept,v2 · Hybrid (BM25 영어 + 기본 e5),1.0
+Q01,spec,v2 · Dense 튜닝 e5 (한국어),3.0
+Q02,spec,v2 · Dense 튜닝 e5 (한국어),6.0
+Q03,spec,v2 · Dense 튜닝 e5 (한국어),2.0
+Q04,spec,v2 · Dense 튜닝 e5 (한국어),1.0
+Q05,spec,v2 · Dense 튜닝 e5 (한국어),1.0
+Q06,spec,v2 · Dense 튜닝 e5 (한국어),9.0
+Q07,spec,v2 · Dense 튜닝 e5 (한국어),1.0
+Q08,procedure,v2 · Dense 튜닝 e5 (한국어),1.0
+Q09,concept,v2 · Dense 튜닝 e5 (한국어),1.0
+Q10,spec,v2 · Dense 튜닝 e5 (한국어),1.0
+Q11,spec,v2 · Dense 튜닝 e5 (한국어),1.0
+Q12,spec,v2 · Dense 튜닝 e5 (한국어),2.0
+Q13,spec,v2 · Dense 튜닝 e5 (한국어),1.0
+Q14,spec,v2 · Dense 튜닝 e5 (한국어),1.0
+Q15,spec,v2 · Dense 튜닝 e5 (한국어),1.0
+Q16,spec,v2 · Dense 튜닝 e5 (한국어),1.0
+Q17,procedure,v2 · Dense 튜닝 e5 (한국어),1.0
+Q18,spec,v2 · Dense 튜닝 e5 (한국어),1.0
+Q19,concept,v2 · Dense 튜닝 e5 (한국어),2.0
+Q20,spec,v2 · Dense 튜닝 e5 (한국어),1.0
+Q21,procedure,v2 · Dense 튜닝 e5 (한국어),
+Q22,troubleshoot,v2 · Dense 튜닝 e5 (한국어),7.0
+Q23,spec,v2 · Dense 튜닝 e5 (한국어),1.0
+Q24,spec,v2 · Dense 튜닝 e5 (한국어),2.0
+Q25,spec,v2 · Dense 튜닝 e5 (한국어),2.0
+Q26,troubleshoot,v2 · Dense 튜닝 e5 (한국어),9.0
+Q27,troubleshoot,v2 · Dense 튜닝 e5 (한국어),
+Q28,troubleshoot,v2 · Dense 튜닝 e5 (한국어),
+Q29,spec,v2 · Dense 튜닝 e5 (한국어),1.0
+Q30,spec,v2 · Dense 튜닝 e5 (한국어),1.0
+Q31,concept,v2 · Dense 튜닝 e5 (한국어),1.0
+Q32,spec,v2 · Dense 튜닝 e5 (한국어),3.0
+Q33,spec,v2 · Dense 튜닝 e5 (한국어),1.0
+Q34,troubleshoot,v2 · Dense 튜닝 e5 (한국어),2.0
+Q35,procedure,v2 · Dense 튜닝 e5 (한국어),1.0
+Q36,troubleshoot,v2 · Dense 튜닝 e5 (한국어),2.0
+Q37,spec,v2 · Dense 튜닝 e5 (한국어),6.0
+Q38,spec,v2 · Dense 튜닝 e5 (한국어),1.0
+Q39,troubleshoot,v2 · Dense 튜닝 e5 (한국어),1.0
+Q40,concept,v2 · Dense 튜닝 e5 (한국어),2.0
+Q01,spec,v2 · Hybrid (BM25 영어 + 튜닝 e5),6.0
+Q02,spec,v2 · Hybrid (BM25 영어 + 튜닝 e5),2.0
+Q03,spec,v2 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q04,spec,v2 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q05,spec,v2 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q06,spec,v2 · Hybrid (BM25 영어 + 튜닝 e5),2.0
+Q07,spec,v2 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q08,procedure,v2 · Hybrid (BM25 영어 + 튜닝 e5),2.0
+Q09,concept,v2 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q10,spec,v2 · Hybrid (BM25 영어 + 튜닝 e5),3.0
+Q11,spec,v2 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q12,spec,v2 · Hybrid (BM25 영어 + 튜닝 e5),3.0
+Q13,spec,v2 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q14,spec,v2 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q15,spec,v2 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q16,spec,v2 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q17,procedure,v2 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q18,spec,v2 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q19,concept,v2 · Hybrid (BM25 영어 + 튜닝 e5),2.0
+Q20,spec,v2 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q21,procedure,v2 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q22,troubleshoot,v2 · Hybrid (BM25 영어 + 튜닝 e5),4.0
+Q23,spec,v2 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q24,spec,v2 · Hybrid (BM25 영어 + 튜닝 e5),6.0
+Q25,spec,v2 · Hybrid (BM25 영어 + 튜닝 e5),4.0
+Q26,troubleshoot,v2 · Hybrid (BM25 영어 + 튜닝 e5),4.0
+Q27,troubleshoot,v2 · Hybrid (BM25 영어 + 튜닝 e5),
+Q28,troubleshoot,v2 · Hybrid (BM25 영어 + 튜닝 e5),3.0
+Q29,spec,v2 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q30,spec,v2 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q31,concept,v2 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q32,spec,v2 · Hybrid (BM25 영어 + 튜닝 e5),7.0
+Q33,spec,v2 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q34,troubleshoot,v2 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q35,procedure,v2 · Hybrid (BM25 영어 + 튜닝 e5),8.0
+Q36,troubleshoot,v2 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q37,spec,v2 · Hybrid (BM25 영어 + 튜닝 e5),4.0
+Q38,spec,v2 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q39,troubleshoot,v2 · Hybrid (BM25 영어 + 튜닝 e5),1.0
+Q40,concept,v2 · Hybrid (BM25 영어 + 튜닝 e5),1.0
