@@ -52,7 +52,7 @@ fig.savefig(FIG / "fig4_retrieval.png")
 # 그림 5: 단계별 생성 결과
 g = pd.read_csv(RES / "generation.csv") if (RES / "generation.csv").exists() else pd.DataFrame()
 if len(g) >= 3:
-    metrics = ["정답률 (답 있는 40문항)", "잘못된 거부율 (답 있는 40문항)", "올바른 거부율 (답 없는 10문항)", "근거 표기율"]
+    metrics = ["정답률", "잘못된 거부율", "근거 표기율", "근거 정확도"]
     short = {"Step 2: Qwen2.5-1.5B RAG (v1 말뭉치, 기본 e5)": "Step 2 · 1.5B",
              "Step 2: Qwen2.5-3B RAG (v1 말뭉치, 기본 e5)": "Step 2 · 3B",
              "Step 3: Qwen2.5-1.5B RAG (v2 말뭉치, 튜닝 e5)": "Step 3 · 1.5B (검색 개선)",

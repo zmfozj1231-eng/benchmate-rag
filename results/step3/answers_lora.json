@@ -1,0 +1,502 @@
+{
+ "Q01": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "meadowlark_19x12_datasheet#p4-t0-0",
+   "meadowlark_19x12_datasheet#p2-2",
+   "meadowlark_19x12_datasheet#p1-2",
+   "meadowlark_19x12_datasheet#p2-1"
+  ],
+  "sec": 87.0
+ },
+ "Q02": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "meadowlark_19x12_datasheet#p4-t0-0",
+   "meadowlark_19x12_datasheet#p3-1",
+   "meadowlark_19x12_datasheet#p1-0",
+   "meadowlark_19x12_datasheet#p3-t0-1"
+  ],
+  "sec": 86.5
+ },
+ "Q03": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "meadowlark_19x12_datasheet#p1-0",
+   "meadowlark_19x12_datasheet#p4-t0-0",
+   "meadowlark_19x12_datasheet#p1-2",
+   "meadowlark_19x12_datasheet#p4-0"
+  ],
+  "sec": 93.4
+ },
+ "Q04": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "meadowlark_19x12_datasheet#p3-t0-0",
+   "meadowlark_19x12_datasheet#p3-t0-1",
+   "meadowlark_19x12_datasheet#p3-2",
+   "meadowlark_1024_datasheet#p6-t0-0"
+  ],
+  "sec": 98.8
+ },
+ "Q05": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "meadowlark_19x12_datasheet#p1-2",
+   "meadowlark_1024_datasheet#p1-1",
+   "meadowlark_19x12_datasheet#p4-t0-0",
+   "meadowlark_1024_datasheet#p1-0"
+  ],
+  "sec": 91.8
+ },
+ "Q06": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "meadowlark_1024_datasheet#p5-1",
+   "meadowlark_1024_datasheet#p6-t0-1",
+   "meadowlark_1024_datasheet#p5-2",
+   "meadowlark_1024_datasheet#p1-2"
+  ],
+  "sec": 86.3
+ },
+ "Q07": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "meadowlark_1024_datasheet#p5-2",
+   "meadowlark_1024_datasheet#p5-1",
+   "meadowlark_1024_datasheet#p1-0",
+   "meadowlark_19x12_datasheet#p2-2"
+  ],
+  "sec": 100.7
+ },
+ "Q08": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "flir_bfs_install#p12-3",
+   "meadowlark_1024_datasheet#p4-0",
+   "holoeye_catalog_v13#p4-0",
+   "meadowlark_19x12_datasheet#p3-0"
+  ],
+  "sec": 84.9
+ },
+ "Q09": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "meadowlark_1024_datasheet#p2-0",
+   "meadowlark_1024_datasheet#p5-0",
+   "meadowlark_1024_datasheet#p5-1",
+   "meadowlark_1024_datasheet#p1-0"
+  ],
+  "sec": 95.2
+ },
+ "Q10": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "meadowlark_1024_datasheet#p2-1",
+   "hamamatsu_lcos_appnote#p16-3",
+   "meadowlark_1024_datasheet#p6-t1-1",
+   "meadowlark_1024_datasheet#p6-t0-1"
+  ],
+  "sec": 84.8
+ },
+ "Q11": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "luminex_slm#p2-1",
+   "luminex_slm#p3-2",
+   "luminex_slm#p3-1",
+   "holoeye_catalog_v13#p5-0"
+  ],
+  "sec": 104.5
+ },
+ "Q12": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "holoeye_catalog_v13#p5-0",
+   "holoeye_catalog_v13#p10-3",
+   "holoeye_catalog_v13#p4-0",
+   "holoeye_catalog_v13#p7-0"
+  ],
+  "sec": 104.2
+ },
+ "Q13": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "holoeye_catalog_v13#p6-1",
+   "holoeye_catalog_v13#p6-0",
+   "holoeye_catalog_v13#p6-2",
+   "luminex_slm#p3-1"
+  ],
+  "sec": 107.8
+ },
+ "Q14": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "holoeye_catalog_v13#p6-0",
+   "holoeye_catalog_v13#p6-1",
+   "hamamatsu_lcos_technote#p6-2",
+   "hamamatsu_lcos_technote#p6-1"
+  ],
+  "sec": 103.4
+ },
+ "Q15": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "holoeye_catalog_v13#p5-0",
+   "holoeye_catalog_v13#p5-2",
+   "holoeye_catalog_v13#p10-0",
+   "holoeye_catalog_v13#p6-2"
+  ],
+  "sec": 95.7
+ },
+ "Q16": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "holoeye_catalog_v13#p8-0",
+   "holoeye_catalog_v13#p8-1",
+   "holoeye_catalog_v13#p6-1",
+   "luminex_slm#p3-0"
+  ],
+  "sec": 95.3
+ },
+ "Q17": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "luminex_slm#p2-4",
+   "holoeye_catalog_v13#p3-2",
+   "holoeye_catalog_v13#p3-1",
+   "flir_bfs_install#p8-1"
+  ],
+  "sec": 112.0
+ },
+ "Q18": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "holoeye_catalog_v13#p2-2",
+   "holoeye_catalog_v13#p2-1",
+   "holoeye_catalog_v13#p3-0",
+   "holoeye_catalog_v13#p2-t1-0"
+  ],
+  "sec": 107.9
+ },
+ "Q19": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "luminex_slm#p2-3",
+   "holoeye_catalog_v13#p2-2",
+   "holoeye_catalog_v13#p2-0",
+   "holoeye_catalog_v13#p2-1"
+  ],
+  "sec": 104.9
+ },
+ "Q20": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "hamamatsu_x15213_datasheet#p3-t0-0",
+   "hamamatsu_x15213_datasheet#p3-0",
+   "hamamatsu_lcos_appnote#p2-0",
+   "hamamatsu_x15213_datasheet#p3-t1-0"
+  ],
+  "sec": 86.3
+ },
+ "Q21": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "hamamatsu_x15213_datasheet#p2-1",
+   "hamamatsu_x15213_datasheet#p3-0",
+   "hamamatsu_lcos_appnote#p3-0",
+   "hamamatsu_lcos_technote#p11-t1-0"
+  ],
+  "sec": 88.4
+ },
+ "Q22": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "hamamatsu_lcos_technote#p9-1",
+   "hamamatsu_lcos_technote#p7-1",
+   "hamamatsu_lcos_technote#p11-3",
+   "hamamatsu_x15213_datasheet#p2-0"
+  ],
+  "sec": 85.2
+ },
+ "Q23": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "hamamatsu_x15213_datasheet#p8-0",
+   "hamamatsu_x15213_datasheet#p1-0",
+   "flir_bfs_install#p11-1",
+   "hamamatsu_lcos_appnote#p2-0"
+  ],
+  "sec": 84.0
+ },
+ "Q24": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "hamamatsu_x15213_datasheet#p3-0",
+   "hamamatsu_lcos_appnote#p2-0",
+   "hamamatsu_lcos_appnote#p16-0",
+   "hamamatsu_x15213_datasheet#p3-t0-0"
+  ],
+  "sec": 111.3
+ },
+ "Q25": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "hamamatsu_lcos_appnote#p11-2",
+   "hamamatsu_x15213_datasheet#p3-2",
+   "hene_kit_manual#p9-0",
+   "hamamatsu_x15213_datasheet#p6-t0-0"
+  ],
+  "sec": 101.5
+ },
+ "Q26": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "hamamatsu_lcos_appnote#p10-1",
+   "hamamatsu_lcos_technote#p11-3",
+   "hamamatsu_lcos_technote#p11-2",
+   "hamamatsu_x15213_datasheet#p6-0"
+  ],
+  "sec": 108.7
+ },
+ "Q27": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "hamamatsu_lcos_technote#p5-4",
+   "hamamatsu_lcos_technote#p9-t1-0",
+   "flir_bfs_install#p12-3",
+   "hamamatsu_x15213_datasheet#p3-2"
+  ],
+  "sec": 141.5
+ },
+ "Q28": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "hamamatsu_lcos_technote#p13-0",
+   "hamamatsu_x15213_datasheet#p3-t1-0",
+   "hamamatsu_lcos_technote#p12-0",
+   "hamamatsu_lcos_technote#p1-2"
+  ],
+  "sec": 138.3
+ },
+ "Q29": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "hamamatsu_lcos_technote#p9-2",
+   "hamamatsu_lcos_appnote#p3-0",
+   "hamamatsu_lcos_technote#p1-2",
+   "hamamatsu_lcos_appnote#p16-0"
+  ],
+  "sec": 111.2
+ },
+ "Q30": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "hamamatsu_lcos_technote#p11-1",
+   "hamamatsu_lcos_technote#p11-t1-0",
+   "hamamatsu_lcos_technote#p11-2",
+   "hamamatsu_x15213_datasheet#p3-t1-0"
+  ],
+  "sec": 99.7
+ },
+ "Q31": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "hamamatsu_lcos_appnote#p10-0",
+   "hamamatsu_lcos_appnote#p10-1",
+   "flir_bfs_install#p37-0",
+   "hamamatsu_lcos_technote#p11-2"
+  ],
+  "sec": 73.7
+ },
+ "Q32": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "hene_kit_manual#p8-0",
+   "hene_kit_manual#p9-0",
+   "hene_kit_manual#p23-1",
+   "hene_kit_manual#p11-0"
+  ],
+  "sec": 75.9
+ },
+ "Q33": {
+  "answer": "632.8 nm 주파수에서는 1800V ± 100V의 전압과 6.5mA의 전류를 사용합니다. [2]",
+  "ctx": [
+   "hene_kit_manual#p10-t0-0",
+   "hene_kit_manual#p10-0",
+   "hene_kit_manual#p9-0",
+   "hene_kit_manual#p24-1"
+  ],
+  "sec": 241.5
+ },
+ "Q34": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "hene_kit_manual#p24-0",
+   "hene_kit_manual#p24-1",
+   "hene_kit_manual#p23-0",
+   "hene_kit_manual#p7-0"
+  ],
+  "sec": 77.0
+ },
+ "Q35": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "hene_kit_manual#p24-1",
+   "hene_kit_manual#p14-0",
+   "hene_kit_manual#p23-0",
+   "hene_kit_manual#p23-1"
+  ],
+  "sec": 85.7
+ },
+ "Q36": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "hene_kit_manual#p24-1",
+   "hene_kit_manual#p14-0",
+   "hene_kit_manual#p6-2",
+   "hene_kit_manual#p7-0"
+  ],
+  "sec": 87.3
+ },
+ "Q37": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "hene_kit_manual#p5-0",
+   "hene_kit_manual#p7-0",
+   "hene_kit_manual#p4-0",
+   "hene_kit_manual#p6-2"
+  ],
+  "sec": 112.5
+ },
+ "Q38": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "flir_bfs_install#p12-1",
+   "flir_bfs_install#p42-0",
+   "flir_bfs_install#p41-1",
+   "flir_bfs_install#p12-2"
+  ],
+  "sec": 283.1
+ },
+ "Q39": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "flir_bfs_install#p17-2",
+   "flir_bfs_install#p17-1",
+   "flir_bfs_install#p17-0",
+   "flir_bfs_install#p9-2"
+  ],
+  "sec": 170.3
+ },
+ "Q40": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "flir_bfs_install#p36-0",
+   "flir_bfs_install#p37-0",
+   "hamamatsu_lcos_appnote#p16-1",
+   "flir_bfs_install#p14-1"
+  ],
+  "sec": 113.6
+ },
+ "U01": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "hamamatsu_lcos_appnote#p16-0",
+   "meadowlark_19x12_datasheet#p4-t0-0",
+   "luminex_slm#p3-1",
+   "holoeye_catalog_v13#p5-0"
+  ],
+  "sec": 87.8
+ },
+ "U02": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "hamamatsu_lcos_technote#p12-1",
+   "meadowlark_19x12_datasheet#p3-t0-1",
+   "meadowlark_19x12_datasheet#p3-t0-0",
+   "meadowlark_1024_datasheet#p6-t0-0"
+  ],
+  "sec": 94.4
+ },
+ "U03": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "hene_kit_manual#p9-0",
+   "hene_kit_manual#p17-0",
+   "hene_kit_manual#p16-0",
+   "hene_kit_manual#p24-1"
+  ],
+  "sec": 75.9
+ },
+ "U04": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "flir_bfs_install#p2-1",
+   "flir_bfs_install#p32-2",
+   "flir_bfs_install#p34-t0-0",
+   "flir_bfs_install#p32-1"
+  ],
+  "sec": 83.4
+ },
+ "U05": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "holoeye_catalog_v13#p2-1",
+   "holoeye_catalog_v13#p3-1",
+   "holoeye_catalog_v13#p2-2",
+   "holoeye_catalog_v13#p3-0"
+  ],
+  "sec": 109.2
+ },
+ "U06": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "meadowlark_1024_datasheet#p5-1",
+   "meadowlark_1024_datasheet#p6-t0-1",
+   "meadowlark_1024_datasheet#p1-0",
+   "hamamatsu_lcos_appnote#p16-3"
+  ],
+  "sec": 114.3
+ },
+ "U07": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "meadowlark_1024_datasheet#p5-1",
+   "hamamatsu_lcos_appnote#p16-1",
+   "meadowlark_19x12_datasheet#p3-t0-1",
+   "hamamatsu_lcos_appnote#p16-0"
+  ],
+  "sec": 107.7
+ },
+ "U08": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "luminex_slm#p2-0",
+   "holoeye_catalog_v13#p11-0",
+   "meadowlark_19x12_datasheet#p4-t0-0",
+   "holoeye_catalog_v13#p10-2"
+  ],
+  "sec": 103.8
+ },
+ "U09": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "hamamatsu_lcos_technote#p1-2",
+   "hamamatsu_lcos_appnote#p18-0",
+   "hamamatsu_lcos_appnote#p16-1",
+   "hamamatsu_lcos_appnote#p17-0"
+  ],
+  "sec": 149.5
+ },
+ "U10": {
+  "answer": "문서에서 찾을 수 없습니다.",
+  "ctx": [
+   "hamamatsu_lcos_appnote#p4-0",
+   "holoeye_catalog_v13#p10-t0-0",
+   "meadowlark_19x12_datasheet#p5-0",
+   "flir_bfs_install#p34-t0-0"
+  ],
+  "sec": 101.5
+ }
+}

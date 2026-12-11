@@ -218,7 +218,7 @@ def stage_lora_train(epochs=2, max_steps=None):
 def stage_generate(which):
     import torch
     from transformers import AutoModelForCausalLM, AutoTokenizer
-    torch.set_num_threads(8)
+    import os; torch.set_num_threads(int(os.environ.get("NT", "8")))
     ch = {c["chunk_id"]: c for c in load_chunks("v2")}
     runs = jload(RES / "runs_v2_ft.json", {})
     tok = AutoTokenizer.from_pretrained(GEN_MODEL)
@@ -245,19 +245,27 @@ def stage_generate(which):
 
 # ---------------- 6. 채점 ----------------
 def stage_score():
+    """네 조건을 같은 문항 집합으로 채점한다.
+    Step 3 원래 모델(base)은 시간 제약으로 앞쪽 일부 문항만 생성했으므로, 답 있는 문항은 base가 생성한 문항으로 맞춘다.
+    답 없는 문항(U01-U10)은 생성된 조건만 채점한다."""
     import re
     ch = {c["chunk_id"]: c for c in load_chunks("v2")}
     qa = load_qa()
+    R = ROOT / "results"
+    sets = [("s2_1.5b", "Step 2: Qwen2.5-1.5B RAG (v1 말뭉치, 기본 e5)", R / "answers_rag_1.5b.json"),
+            ("s2_3b", "Step 2: Qwen2.5-3B RAG (v1 말뭉치, 기본 e5)", R / "answers_rag_3b.json"),
+            ("base", "Step 3: Qwen2.5-1.5B RAG (v2 말뭉치, 튜닝 e5)", RES / "answers_base.json"),
+            ("lora", "Step 3: Qwen2.5-1.5B + LoRA RAG (v2, 튜닝 e5)", RES / "answers_lora.json")]
+    allans = {k: jload(f, {}) for k, _, f in sets}
+    v1 = [c["chunk_id"] for c in load_chunks("v1")]
+    for v in allans.values():  # Step 2 답변의 ctx는 v1 구절 번호(int)로 저장되어 있다
+        for a in v.values():
+            a["ctx"] = [v1[x] if isinstance(x, int) else x for x in a["ctx"]]
+    A = [q for q in qa if q["gold"] and all(q["qid"] in v for v in allans.values())]
+    U = [q for q in qa if not q["gold"]]
     rows, detail = [], []
-    old = pd.read_csv(ROOT / "results" / "generation.csv")
-    for _, r in old[old["mode"].str.startswith("RAG")].iterrows():
-        rows.append({"setting": f"Step 2: {r.model} RAG (v1 말뭉치, 기본 e5)", **{k: r[k] for k in old.columns if k not in ("model", "mode")}})
-    for which, label in [("base", "Step 3: Qwen2.5-1.5B RAG (v2 말뭉치, 튜닝 e5)"), ("lora", "Step 3: Qwen2.5-1.5B + LoRA RAG (v2, 튜닝 e5)")]:
-        ans = jload(RES / f"answers_{which}.json", {})
-        if len(ans) < 50:
-            continue
-        A = [q for q in qa if q["gold"]]
-        U = [q for q in qa if not q["gold"]]
+    for which, label, _ in sets:
+        ans = allans[which]
         cor = [key_match(ans[q["qid"]]["answer"], q["keys"]) and not is_refusal(ans[q["qid"]]["answer"]) for q in A]
         cite_any, cite_ok = [], []
         for q in A:
@@ -266,19 +274,21 @@ def stage_score():
             c = [a["ctx"][i - 1] for i in ids if 0 < i <= len(a["ctx"])]
             cite_any.append(bool(c))
             g = {tuple(x) for x in q["gold"]}
-            cite_ok.append(any((ch[x]["doc_id"], ch[x]["page"]) in g for x in c))
-        rows.append({"setting": label,
-                     "정답률 (답 있는 40문항)": np.mean(cor),
-                     "잘못된 거부율 (답 있는 40문항)": np.mean([is_refusal(ans[q["qid"]]["answer"]) for q in A]),
-                     "올바른 거부율 (답 없는 10문항)": np.mean([is_refusal(ans[q["qid"]]["answer"]) for q in U]),
+            cite_ok.append(any(x in ch and (ch[x]["doc_id"], ch[x]["page"]) in g for x in c))
+        Uw = [q for q in U if q["qid"] in ans]
+        rows.append({"setting": label, "답 있는 문항 수": len(A), "답 없는 문항 수": len(Uw),
+                     "정답률": np.mean(cor),
+                     "잘못된 거부율": np.mean([is_refusal(ans[q["qid"]]["answer"]) for q in A]),
+                     "올바른 거부율": np.mean([is_refusal(ans[q["qid"]]["answer"]) for q in Uw]) if Uw else np.nan,
                      "근거 표기율": np.mean(cite_any), "근거 정확도": np.mean(cite_ok),
-                     "평균 생성 시간(s)": np.mean([v["sec"] for v in ans.values()])})
-        for q in qa:
-            a = ans[q["qid"]]["answer"]
-            g = {tuple(x) for x in q["gold"]}
-            hit = any((ch[x]["doc_id"], ch[x]["page"]) in g for x in ans[q["qid"]]["ctx"]) if q["gold"] else None
-            detail.append({"qid": q["qid"], "type": q["type"], "setting": which, "hit@4": hit, "question": q["question"], "answer": a,
-                           "correct": (key_match(a, q["keys"]) and not is_refusal(a)) if q["gold"] else None, "refusal": is_refusal(a)})
+                     "평균 생성 시간(s)": np.mean([ans[q["qid"]]["sec"] for q in A])})
+        if which in ("base", "lora"):
+            for q in A + Uw:
+                a = ans[q["qid"]]["answer"]
+                g = {tuple(x) for x in q["gold"]}
+                hit = any((ch[x]["doc_id"], ch[x]["page"]) in g for x in ans[q["qid"]]["ctx"]) if q["gold"] else None
+                detail.append({"qid": q["qid"], "type": q["type"], "setting": which, "hit@4": hit, "question": q["question"], "answer": a,
+                               "correct": (key_match(a, q["keys"]) and not is_refusal(a)) if q["gold"] else None, "refusal": is_refusal(a)})
     df = pd.DataFrame(rows)
     df.to_csv(RES / "generation.csv", index=False, encoding="utf-8-sig")
     pd.DataFrame(detail).to_csv(RES / "generation_per_question.csv", index=False, encoding="utf-8-sig")

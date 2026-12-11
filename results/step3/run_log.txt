@@ -1,2 +1,48 @@
 trainable params: 2,179,072 || all params: 1,545,893,376 || trainable%: 0.1410
 [transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+step 5/104 loss 1.814 (321s)
+step 10/104 loss 0.949 (662s)
+step 15/104 loss 0.819 (960s)
+step 20/104 loss 1.089 (1280s)
+step 25/104 loss 1.581 (1583s)
+step 30/104 loss 0.919 (1901s)
+step 35/104 loss 1.401 (2172s)
+step 40/104 loss 1.089 (2459s)
+step 45/104 loss 1.129 (2765s)
+step 50/104 loss 1.430 (3109s)
+step 55/104 loss 0.907 (3428s)
+step 60/104 loss 0.622 (3801s)
+step 65/104 loss 1.151 (4070s)
+step 70/104 loss 0.740 (4454s)
+step 75/104 loss 0.751 (4841s)
+step 80/104 loss 1.133 (5634s)
+step 85/104 loss 1.099 (6899s)
+step 90/104 loss 1.181 (8029s)
+step 95/104 loss 0.679 (9026s)
+step 100/104 loss 1.263 (10223s)
+saved C:\Users\PIELAB\Desktop\새 폴더\숭실대 대학원 수업\1-1\자연어 처리\benchmate_rag\models\qwen1.5b-benchmate-lora in 11106s
+Q01 (87s) 문서에서 찾을 수 없습니다.
+Q02 (86s) 문서에서 찾을 수 없습니다.
+Q03 (93s) 문서에서 찾을 수 없습니다.
+Q04 (99s) 문서에서 찾을 수 없습니다.
+Q05 (92s) 문서에서 찾을 수 없습니다.
+Q06 (86s) 문서에서 찾을 수 없습니다.
+Q07 (101s) 문서에서 찾을 수 없습니다.
+Q08 (85s) 문서에서 찾을 수 없습니다.
+Q09 (95s) 문서에서 찾을 수 없습니다.
+Q10 (85s) 문서에서 찾을 수 없습니다.
+Q11 (105s) 문서에서 찾을 수 없습니다.
+Q12 (104s) 문서에서 찾을 수 없습니다.
+Q13 (108s) 문서에서 찾을 수 없습니다.
+Q14 (103s) 문서에서 찾을 수 없습니다.
+Q15 (96s) 문서에서 찾을 수 없습니다.
+Q16 (95s) 문서에서 찾을 수 없습니다.
+Q17 (112s) 문서에서 찾을 수 없습니다.
+Q18 (108s) 문서에서 찾을 수 없습니다.
+Q19 (105s) 문서에서 찾을 수 없습니다.
+Q20 (86s) 문서에서 찾을 수 없습니다.
+Q21 (88s) 문서에서 찾을 수 없습니다.
+Q22 (85s) 문서에서 찾을 수 없습니다.
+Q23 (84s) 문서에서 찾을 수 없습니다.
+Q24 (111s) 문서에서 찾을 수 없습니다.
+Q25 (101s) 문서에서 찾을 수 없습니다.
